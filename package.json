@@ -6,11 +6,19 @@
   "license": "UNLICENSED",
   "private": true,
   "dependencies": {
+    "@radix-ui/react-slot": "^1.2.4",
     "@remotion/cli": "4.0.441",
+    "@remotion/google-fonts": "^4.0.441",
+    "@remotion/media": "^4.0.441",
+    "@remotion/tailwind-v4": "4.0.441",
+    "@remotion/transitions": "^4.0.441",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "lucide-react": "^1.7.0",
     "react": "19.2.3",
     "react-dom": "19.2.3",
     "remotion": "4.0.441",
-    "@remotion/tailwind-v4": "4.0.441",
+    "tailwind-merge": "^3.5.0",
     "tailwindcss": "4.0.0"
   },
   "devDependencies": {
